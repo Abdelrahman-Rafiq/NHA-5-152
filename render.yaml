@@ -17,5 +17,3 @@ services:
         value: "1"
       - key: CORS_ORIGINS
         value: "*"
-      - key: TELEGRAM_BOT_TOKEN
-        sync: false
